@@ -1,0 +1,87 @@
+======================================================================
+Sentence: I saw the man with the telescope.
+======================================================================
+
+TOKEN / POS ANALYSIS:
+----------------------------------------------------------------------
+I               POS=PRON     TAG=PRP      DEP=nsubj        HEAD=saw             LEMMA=I
+saw             POS=VERB     TAG=VBD      DEP=ROOT         HEAD=saw             LEMMA=see
+the             POS=DET      TAG=DT       DEP=det          HEAD=man             LEMMA=the
+man             POS=NOUN     TAG=NN       DEP=dobj         HEAD=saw             LEMMA=man
+with            POS=ADP      TAG=IN       DEP=prep         HEAD=man             LEMMA=with
+the             POS=DET      TAG=DT       DEP=det          HEAD=telescope       LEMMA=the
+telescope       POS=NOUN     TAG=NN       DEP=pobj         HEAD=with            LEMMA=telescope
+.               POS=PUNCT    TAG=.        DEP=punct        HEAD=saw             LEMMA=.
+
+DEPENDENCY RELATIONS:
+----------------------------------------------------------------------
+I --> nsubj --> saw
+saw --> ROOT --> saw
+the --> det --> man
+man --> dobj --> saw
+with --> prep --> man
+the --> det --> telescope
+telescope --> pobj --> with
+
+======================================================================
+Sentence: The chicken is ready to eat.
+======================================================================
+
+TOKEN / POS ANALYSIS:
+----------------------------------------------------------------------
+The             POS=DET      TAG=DT       DEP=det          HEAD=chicken         LEMMA=the
+chicken         POS=NOUN     TAG=NN       DEP=nsubj        HEAD=is              LEMMA=chicken
+is              POS=AUX      TAG=VBZ      DEP=ROOT         HEAD=is              LEMMA=be
+ready           POS=ADJ      TAG=JJ       DEP=acomp        HEAD=is              LEMMA=ready
+to              POS=PART     TAG=TO       DEP=aux          HEAD=eat             LEMMA=to
+eat             POS=VERB     TAG=VB       DEP=xcomp        HEAD=ready           LEMMA=eat
+.               POS=PUNCT    TAG=.        DEP=punct        HEAD=is              LEMMA=.
+
+DEPENDENCY RELATIONS:
+----------------------------------------------------------------------
+The --> det --> chicken
+chicken --> nsubj --> is
+is --> ROOT --> is
+ready --> acomp --> is
+to --> aux --> eat
+eat --> xcomp --> ready
+
+======================================================================
+Sentence: Visiting relatives can be boring.
+======================================================================
+
+TOKEN / POS ANALYSIS:
+----------------------------------------------------------------------
+Visiting        POS=VERB     TAG=VBG      DEP=csubj        HEAD=be              LEMMA=visit
+relatives       POS=NOUN     TAG=NNS      DEP=dobj         HEAD=Visiting        LEMMA=relative
+can             POS=AUX      TAG=MD       DEP=aux          HEAD=be              LEMMA=can
+be              POS=AUX      TAG=VB       DEP=ROOT         HEAD=be              LEMMA=be
+boring          POS=ADJ      TAG=JJ       DEP=acomp        HEAD=be              LEMMA=boring
+.               POS=PUNCT    TAG=.        DEP=punct        HEAD=be              LEMMA=.
+
+DEPENDENCY RELATIONS:
+----------------------------------------------------------------------
+Visiting --> csubj --> be
+relatives --> dobj --> Visiting
+can --> aux --> be
+be --> ROOT --> be
+boring --> acomp --> be
+
+======================================================================
+Sentence: I observed her duck.
+======================================================================
+
+TOKEN / POS ANALYSIS:
+----------------------------------------------------------------------
+I               POS=PRON     TAG=PRP      DEP=nsubj        HEAD=observed        LEMMA=I
+observed        POS=VERB     TAG=VBD      DEP=ROOT         HEAD=observed        LEMMA=observe
+her             POS=PRON     TAG=PRP$     DEP=poss         HEAD=duck            LEMMA=her
+duck            POS=NOUN     TAG=NN       DEP=dobj         HEAD=observed        LEMMA=duck
+.               POS=PUNCT    TAG=.        DEP=punct        HEAD=observed        LEMMA=.
+
+DEPENDENCY RELATIONS:
+----------------------------------------------------------------------
+I --> nsubj --> observed
+observed --> ROOT --> observed
+her --> poss --> duck
+duck --> dobj --> observed

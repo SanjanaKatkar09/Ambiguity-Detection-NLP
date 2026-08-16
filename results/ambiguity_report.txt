@@ -1,0 +1,163 @@
+
+================================================================================
+Sentence: I saw the man with the telescope.
+================================================================================
+POS TAGGING:
+--------------------------------------------------------------------------------
+I               POS=PRON     TAG=PRP      DEP=nsubj        HEAD=saw             LEMMA=I
+saw             POS=VERB     TAG=VBD      DEP=ROOT         HEAD=saw             LEMMA=see
+the             POS=DET      TAG=DT       DEP=det          HEAD=man             LEMMA=the
+man             POS=NOUN     TAG=NN       DEP=dobj         HEAD=saw             LEMMA=man
+with            POS=ADP      TAG=IN       DEP=prep         HEAD=man             LEMMA=with
+the             POS=DET      TAG=DT       DEP=det          HEAD=telescope       LEMMA=the
+telescope       POS=NOUN     TAG=NN       DEP=pobj         HEAD=with            LEMMA=telescope
+
+DEPENDENCY RELATIONS:
+--------------------------------------------------------------------------------
+I --> nsubj --> saw
+saw --> ROOT --> saw
+the --> det --> man
+man --> dobj --> saw
+with --> prep --> man
+the --> det --> telescope
+telescope --> pobj --> with
+
+AUTOMATIC AMBIGUITY INDICATORS:
+--------------------------------------------------------------------------------
+[DETECTED] Prepositional phrase 'with telescope' may have alternative attachment interpretations.
+
+AMBIGUITY CLASSIFICATION:
+--------------------------------------------------------------------------------
+Potentially Ambiguous: YES
+Ambiguity Type: Attachment, Syntactic
+Potential Ambiguity Score: 45/100
+
+POSSIBLE INTERPRETATIONS:
+--------------------------------------------------------------------------------
+1. The speaker used a telescope to see the man.
+2. The speaker saw a man who had a telescope.
+
+POS TAGGING & PARSING RESOLUTION:
+--------------------------------------------------------------------------------
+Resolution Status: Partially Resolved
+Reason: The parser selects a preferred analysis, but alternative interpretations may still be possible.
+
+
+================================================================================
+Sentence: The chicken is ready to eat.
+================================================================================
+POS TAGGING:
+--------------------------------------------------------------------------------
+The             POS=DET      TAG=DT       DEP=det          HEAD=chicken         LEMMA=the
+chicken         POS=NOUN     TAG=NN       DEP=nsubj        HEAD=is              LEMMA=chicken
+is              POS=AUX      TAG=VBZ      DEP=ROOT         HEAD=is              LEMMA=be
+ready           POS=ADJ      TAG=JJ       DEP=acomp        HEAD=is              LEMMA=ready
+to              POS=PART     TAG=TO       DEP=aux          HEAD=eat             LEMMA=to
+eat             POS=VERB     TAG=VB       DEP=xcomp        HEAD=ready           LEMMA=eat
+
+DEPENDENCY RELATIONS:
+--------------------------------------------------------------------------------
+The --> det --> chicken
+chicken --> nsubj --> is
+is --> ROOT --> is
+ready --> acomp --> is
+to --> aux --> eat
+eat --> xcomp --> ready
+
+AUTOMATIC AMBIGUITY INDICATORS:
+--------------------------------------------------------------------------------
+[DETECTED] The construction 'ready to eat' allows two semantic interpretations: the subject may be the eater or the entity to be eaten.
+
+AMBIGUITY CLASSIFICATION:
+--------------------------------------------------------------------------------
+Potentially Ambiguous: YES
+Ambiguity Type: Semantic
+Potential Ambiguity Score: 30/100
+
+POSSIBLE INTERPRETATIONS:
+--------------------------------------------------------------------------------
+1. The chicken is prepared and ready to be eaten.
+2. The chicken is ready to eat something.
+
+POS TAGGING & PARSING RESOLUTION:
+--------------------------------------------------------------------------------
+Resolution Status: Not Fully Resolved
+Reason: POS tagging and dependency parsing provide grammatical structure, but semantic and contextual information is needed.
+
+
+================================================================================
+Sentence: Visiting relatives can be boring.
+================================================================================
+POS TAGGING:
+--------------------------------------------------------------------------------
+Visiting        POS=VERB     TAG=VBG      DEP=csubj        HEAD=be              LEMMA=visit
+relatives       POS=NOUN     TAG=NNS      DEP=dobj         HEAD=Visiting        LEMMA=relative
+can             POS=AUX      TAG=MD       DEP=aux          HEAD=be              LEMMA=can
+be              POS=AUX      TAG=VB       DEP=ROOT         HEAD=be              LEMMA=be
+boring          POS=ADJ      TAG=JJ       DEP=acomp        HEAD=be              LEMMA=boring
+
+DEPENDENCY RELATIONS:
+--------------------------------------------------------------------------------
+Visiting --> csubj --> be
+relatives --> dobj --> Visiting
+can --> aux --> be
+be --> ROOT --> be
+boring --> acomp --> be
+
+AUTOMATIC AMBIGUITY INDICATORS:
+--------------------------------------------------------------------------------
+[DETECTED] 'Visiting' is an -ing form that may participate in different syntactic interpretations.
+
+AMBIGUITY CLASSIFICATION:
+--------------------------------------------------------------------------------
+Potentially Ambiguous: YES
+Ambiguity Type: Syntactic
+Potential Ambiguity Score: 25/100
+
+POSSIBLE INTERPRETATIONS:
+--------------------------------------------------------------------------------
+1. Going to visit relatives can be boring.
+2. Relatives who are visiting can be boring.
+
+POS TAGGING & PARSING RESOLUTION:
+--------------------------------------------------------------------------------
+Resolution Status: Partially Resolved
+Reason: The parser selects a preferred analysis, but alternative interpretations may still be possible.
+
+
+================================================================================
+Sentence: I observed her duck.
+================================================================================
+POS TAGGING:
+--------------------------------------------------------------------------------
+I               POS=PRON     TAG=PRP      DEP=nsubj        HEAD=observed        LEMMA=I
+observed        POS=VERB     TAG=VBD      DEP=ROOT         HEAD=observed        LEMMA=observe
+her             POS=PRON     TAG=PRP$     DEP=poss         HEAD=duck            LEMMA=her
+duck            POS=NOUN     TAG=NN       DEP=dobj         HEAD=observed        LEMMA=duck
+
+DEPENDENCY RELATIONS:
+--------------------------------------------------------------------------------
+I --> nsubj --> observed
+observed --> ROOT --> observed
+her --> poss --> duck
+duck --> dobj --> observed
+
+AUTOMATIC AMBIGUITY INDICATORS:
+--------------------------------------------------------------------------------
+[DETECTED] 'duck' can potentially function as: NOUN, VERB
+
+AMBIGUITY CLASSIFICATION:
+--------------------------------------------------------------------------------
+Potentially Ambiguous: YES
+Ambiguity Type: Lexical, Syntactic
+Potential Ambiguity Score: 50/100
+
+POSSIBLE INTERPRETATIONS:
+--------------------------------------------------------------------------------
+1. I observed the duck belonging to her.
+2. I observed her perform the action of ducking.
+
+POS TAGGING & PARSING RESOLUTION:
+--------------------------------------------------------------------------------
+Resolution Status: Partially Resolved
+Reason: The parser selects a preferred analysis, but alternative interpretations may still be possible.

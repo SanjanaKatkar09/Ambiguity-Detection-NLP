@@ -1,0 +1,5 @@
+Sentence,Ambiguity Type,Ambiguity Score,POS/Parsing Resolution
+I saw the man with the telescope.,"Attachment, Syntactic",45,Partially Resolved
+The chicken is ready to eat.,Semantic,30,Not Fully Resolved
+Visiting relatives can be boring.,Syntactic,25,Partially Resolved
+I observed her duck.,"Lexical, Syntactic",50,Partially Resolved
